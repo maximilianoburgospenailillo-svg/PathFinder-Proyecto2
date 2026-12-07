@@ -1,0 +1,14 @@
+bin/
+obj/
+publish/
+*.env
+pathfinder.env
+mapa/
+*.osm
+*.pbf
+piper-env/
+vosk-model*/
+*.onnx
+*.onnx.json
+grabaciones/
+*.wav
